@@ -54,7 +54,7 @@ export default function Industries() {
                     <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
                       Segment 0{idx + 1}
                     </p>
-                    <h2 className="text-2xl font-bold text-navy sm:text-3xl">
+                    <h2 className="text-2xl font-semibold text-navy sm:text-3xl">
                       {segment.title}
                     </h2>
                     <p className="text-base font-medium text-navy/90">

@@ -114,7 +114,7 @@ export default function ProductDetails() {
       <section className="py-16 sm:py-24">
         <Container size="narrow">
           <Card tone="white" padding="lg" className="text-center">
-            <h1 className="text-2xl font-bold text-navy sm:text-3xl">
+            <h1 className="text-2xl font-semibold text-navy sm:text-3xl">
               Product Not Found
             </h1>
             <p className="mt-2 text-sm text-cool-grey sm:text-base">
@@ -207,7 +207,7 @@ export default function ProductDetails() {
                 <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
                   {product.category}
                 </p>
-                <h1 className="mt-1.5 text-3xl font-bold text-navy sm:text-4xl">
+                <h1 className="mt-1.5 text-3xl font-semibold text-navy sm:text-4xl">
                   {product.name}
                 </h1>
                 <p className="mt-3 text-base leading-relaxed text-cool-grey">
@@ -334,7 +334,7 @@ export default function ProductDetails() {
       {/* Specifications Table */}
       <section className="py-12 sm:py-16">
         <Container size="narrow">
-          <h2 className="text-2xl font-bold text-navy sm:text-3xl">
+          <h2 className="text-2xl font-semibold text-navy sm:text-3xl">
             Product Specifications
           </h2>
           <p className="mt-2 text-sm text-cool-grey sm:text-base">

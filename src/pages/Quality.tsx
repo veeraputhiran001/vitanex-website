@@ -98,8 +98,8 @@ export default function Quality() {
                     <span
                       className={
                         idx === QUALITY_SUPPLY_FLOW.length - 1
-                          ? 'mt-1 block text-base font-bold text-white'
-                          : 'mt-1 block text-base font-bold text-navy'
+                          ? 'mt-1 block text-base font-semibold text-white'
+                          : 'mt-1 block text-base font-semibold text-navy'
                       }
                     >
                       {stage}

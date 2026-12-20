@@ -267,7 +267,7 @@ export function QuoteForm({
         <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
           Product Enquiry Form
         </p>
-        <h2 className="mt-1.5 text-2xl font-bold text-navy sm:text-3xl">{title}</h2>
+        <h2 className="mt-1.5 text-2xl font-semibold text-navy sm:text-3xl">{title}</h2>
         <p className="mt-2 text-sm text-cool-grey sm:text-base">{subtitle}</p>
       </div>
 

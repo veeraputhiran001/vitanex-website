@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://vitanexhealthcare.com/sitemap.xml
+Sitemap: https://vitanex-healthcare.vercel.app/sitemap.xml

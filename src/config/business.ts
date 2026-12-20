@@ -29,5 +29,5 @@ export const BUSINESS_CONFIG: BusinessConfig = {
       'https://maps.google.com/?q=20+A/1+North+Street+Ayyanapuram+Chatrapatti+626102+Rajapalayam+Tamil+Nadu+India',
   },
   copyright: '© 2026 VITANEX Healthcare. All Rights Reserved.',
-  siteUrl: import.meta.env.VITE_SITE_URL || 'https://vitanexhealthcare.com',
+  siteUrl: import.meta.env.VITE_SITE_URL || 'https://vitanex-healthcare.vercel.app',
 };

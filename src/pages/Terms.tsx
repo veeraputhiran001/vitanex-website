@@ -29,7 +29,7 @@ export default function Terms() {
             </p>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">1. Business Relationship &amp; Enquiries</h2>
+              <h2 className="text-lg font-semibold text-navy">1. Business Relationship &amp; Enquiries</h2>
               <p className="mt-2">
                 {BUSINESS_CONFIG.brandName} operates as a healthcare products
                 distribution business. Submitting a quotation enquiry through this
@@ -39,7 +39,7 @@ export default function Terms() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">2. Product Specifications &amp; Availability</h2>
+              <h2 className="text-lg font-semibold text-navy">2. Product Specifications &amp; Availability</h2>
               <p className="mt-2">
                 Product descriptions, widths, grades, sterility status, and packaging
                 formats displayed on the website are informational. Final commercial
@@ -49,7 +49,7 @@ export default function Terms() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">3. Service Coverage</h2>
+              <h2 className="text-lg font-semibold text-navy">3. Service Coverage</h2>
               <p className="mt-2">
                 Supply and dispatch across India are subject to serviceability, stock
                 availability, and mutually agreed logistics terms.
@@ -57,7 +57,7 @@ export default function Terms() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">4. Intellectual Property</h2>
+              <h2 className="text-lg font-semibold text-navy">4. Intellectual Property</h2>
               <p className="mt-2">
                 The VITANEX Healthcare name, branding, and website content may not be
                 reproduced or redistributed for commercial misrepresentation without prior
@@ -66,7 +66,7 @@ export default function Terms() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">5. Contact</h2>
+              <h2 className="text-lg font-semibold text-navy">5. Contact</h2>
               <p className="mt-2">
                 Questions regarding these terms may be directed to{' '}
                 <a

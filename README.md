@@ -48,7 +48,7 @@ npx supabase secrets set \
 2. Add environment variables in Project Settings:
    - `VITE_SUPABASE_URL`
    - `VITE_SUPABASE_ANON_KEY`
-   - `VITE_SITE_URL` (your production domain, e.g. `https://vitanexhealthcare.com`)
+   - `VITE_SITE_URL` (your production domain, e.g. `https://vitanex-healthcare.vercel.app`)
 3. Deploy. SPA rewrites and security headers are preconfigured in [vercel.json](./vercel.json).
 
 ### Netlify
@@ -67,6 +67,6 @@ npm run build
 ## Pre-Launch Checklist
 - Replace temporary placeholder logos (`public/logo/`) and photography (`public/images/`, `public/products/`) with verified brand assets.
 - Confirm final phone/WhatsApp number in `src/config/business.ts` and `public.business_settings`.
-- Update domain URL in `public/robots.txt`, `public/sitemap.xml`, and `VITE_SITE_URL` if different from `https://vitanexhealthcare.com`.
+- Update domain URL in `public/robots.txt`, `public/sitemap.xml`, and `VITE_SITE_URL` if different from `https://vitanex-healthcare.vercel.app`.
 - Have legal counsel review `PrivacyPolicy.tsx` and `Terms.tsx`.
 - Configure Resend secrets above and run a test enquiry submission end-to-end.

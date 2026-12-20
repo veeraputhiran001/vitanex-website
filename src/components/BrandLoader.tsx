@@ -36,7 +36,7 @@ export function BrandLoader({
       className={cn(
         'flex flex-col items-center justify-center px-4 select-none',
         isFullscreen &&
-          'fixed inset-0 z-50 bg-gradient-to-br from-[#F0F9FF] via-white to-[#E0F2FE]/80',
+        'fixed inset-0 z-50 bg-gradient-to-br from-[#F0F9FF] via-white to-[#E0F2FE]/80',
         variant === 'page' && 'min-h-[55vh] py-16',
         isCompact && 'py-6',
         className,
@@ -118,7 +118,7 @@ export function BrandLoader({
 
       {!isCompact ? (
         <div className="vx-loader-wordmark mt-6 flex flex-col items-center text-center">
-          <span className="font-display text-lg font-bold tracking-[0.14em] text-[#142B45] sm:text-xl">
+          <span className="font-display text-lg font-semibold tracking-[0.14em] text-[#142B45] sm:text-xl">
             VITANEX
           </span>
           <span className="mt-1 text-[10px] font-semibold tracking-[0.28em] text-[#5B9B8C] uppercase">

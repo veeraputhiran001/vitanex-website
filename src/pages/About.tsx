@@ -62,7 +62,7 @@ export default function About() {
                 <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
                   Who We Are
                 </p>
-                <h2 className="text-2xl font-bold text-navy sm:text-3xl">
+                <h2 className="text-2xl font-semibold text-navy sm:text-3xl">
                   Distribution Built Around Dependable Sourcing
                 </h2>
                 <p className="text-base leading-relaxed text-cool-grey">
@@ -112,7 +112,7 @@ export default function About() {
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-teal-light">
                   <Eye className="h-5 w-5" aria-hidden="true" />
                 </div>
-                <h2 className="text-2xl font-bold text-white">Our Vision</h2>
+                <h2 className="text-2xl font-semibold text-white">Our Vision</h2>
                 <p className="text-base leading-relaxed text-sky">
                   To become a trusted healthcare distribution partner across India by
                   building strong supply relationships and delivering dependable healthcare
@@ -127,7 +127,7 @@ export default function About() {
                   <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-ice text-teal">
                     <Compass className="h-5 w-5" aria-hidden="true" />
                   </div>
-                  <h2 className="text-2xl font-bold text-navy">Our Mission</h2>
+                  <h2 className="text-2xl font-semibold text-navy">Our Mission</h2>
                 </div>
                 <ul className="space-y-3">
                   {MISSION_POINTS.map((point) => (
@@ -153,7 +153,7 @@ export default function About() {
             <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
               Core Values
             </p>
-            <h2 className="mt-2 text-2xl font-bold text-navy sm:text-3xl">
+            <h2 className="mt-2 text-2xl font-semibold text-navy sm:text-3xl">
               Principles Guiding Every Supply Partnership
             </h2>
           </div>

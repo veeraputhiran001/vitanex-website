@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://vitanexhealthcare.com/</loc>
+    <loc>https://vitanex-healthcare.vercel.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/about</loc>
+    <loc>https://vitanex-healthcare.vercel.app/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/products</loc>
+    <loc>https://vitanex-healthcare.vercel.app/products</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/products/cotton-roller-bandage</loc>
+    <loc>https://vitanex-healthcare.vercel.app/products/cotton-roller-bandage</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/quality-supply</loc>
+    <loc>https://vitanex-healthcare.vercel.app/quality-supply</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/why-vitanex</loc>
+    <loc>https://vitanex-healthcare.vercel.app/why-vitanex</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/industries</loc>
+    <loc>https://vitanex-healthcare.vercel.app/industries</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/contact</loc>
+    <loc>https://vitanex-healthcare.vercel.app/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/privacy-policy</loc>
+    <loc>https://vitanex-healthcare.vercel.app/privacy-policy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://vitanexhealthcare.com/terms-and-conditions</loc>
+    <loc>https://vitanex-healthcare.vercel.app/terms-and-conditions</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

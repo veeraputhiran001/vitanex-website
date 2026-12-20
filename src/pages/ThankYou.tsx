@@ -41,7 +41,7 @@ export default function ThankYou() {
             </div>
 
             <div className="space-y-3">
-              <h1 className="text-2xl font-bold text-navy sm:text-3xl">
+              <h1 className="text-2xl font-semibold text-navy sm:text-3xl">
                 Enquiry Received
               </h1>
               <p className="mx-auto max-w-xl text-base leading-relaxed text-cool-grey">

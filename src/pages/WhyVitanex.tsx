@@ -56,7 +56,7 @@ export default function WhyVitanex() {
                 <p className="text-xs font-semibold tracking-[0.14em] text-teal uppercase">
                   Distribution Advantage
                 </p>
-                <h2 className="text-2xl font-bold text-navy sm:text-3xl">
+                <h2 className="text-2xl font-semibold text-navy sm:text-3xl">
                   Rooted in Chatrapatti&apos;s Textile Supply Ecosystem
                 </h2>
                 <p className="text-base leading-relaxed text-cool-grey">
@@ -94,7 +94,7 @@ export default function WhyVitanex() {
                         <span className="text-xs font-semibold tracking-wider text-teal uppercase">
                           0{idx + 1}
                         </span>
-                        <h2 className="text-xl font-bold text-navy">
+                        <h2 className="text-xl font-semibold text-navy">
                           {DISPLAY_TITLES[pillar.id] ?? pillar.title}
                         </h2>
                       </div>

@@ -29,7 +29,7 @@ export default function PrivacyPolicy() {
             </p>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">1. Information We Collect</h2>
+              <h2 className="text-lg font-semibold text-navy">1. Information We Collect</h2>
               <p className="mt-2">
                 When you submit a product quotation enquiry on our website, we collect
                 business contact and procurement details you voluntarily provide, such as
@@ -39,7 +39,7 @@ export default function PrivacyPolicy() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">2. How We Use Information</h2>
+              <h2 className="text-lg font-semibold text-navy">2. How We Use Information</h2>
               <p className="mt-2">
                 Enquiry information is used strictly to evaluate your product
                 requirements, prepare commercial quotations, coordinate order fulfilment,
@@ -49,7 +49,7 @@ export default function PrivacyPolicy() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">3. Data Storage &amp; Security</h2>
+              <h2 className="text-lg font-semibold text-navy">3. Data Storage &amp; Security</h2>
               <p className="mt-2">
                 Submitted enquiry records are stored securely with restricted
                 administrative access. Sensitive customer records are not persisted in
@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">4. Third-Party Links &amp; WhatsApp</h2>
+              <h2 className="text-lg font-semibold text-navy">4. Third-Party Links &amp; WhatsApp</h2>
               <p className="mt-2">
                 Choosing to initiate a conversation via WhatsApp or map links transfers
                 you to external services governed by their respective privacy policies.
@@ -68,7 +68,7 @@ export default function PrivacyPolicy() {
             </div>
 
             <div>
-              <h2 className="text-lg font-bold text-navy">5. Contact for Data Requests</h2>
+              <h2 className="text-lg font-semibold text-navy">5. Contact for Data Requests</h2>
               <p className="mt-2">
                 To update or request deletion of your business enquiry details, please
                 email{' '}

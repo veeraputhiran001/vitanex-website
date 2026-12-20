@@ -7,14 +7,7 @@
     <link rel="icon" type="image/svg+xml" href="/logo/vitanex-favicon.svg" />
     <link
       rel="preload"
-      href="/fonts/ClashGrotesk-Variable.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/fonts/Satoshi-Variable.woff2"
+      href="/fonts/CabinetGrotesk-Variable.woff2"
       as="font"
       type="font/woff2"
       crossorigin
@@ -102,12 +95,12 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        font-family: "Clash Grotesk", "Satoshi", "Inter", system-ui, -apple-system, sans-serif;
+        font-family: "Cabinet Grotesk", "Inter", system-ui, -apple-system, sans-serif;
         animation: vx-b-up 380ms cubic-bezier(0.23, 1, 0.32, 1) both;
       }
       .vx-b-title {
         font-size: 19px;
-        font-weight: 700;
+        font-weight: 600;
         letter-spacing: 0.14em;
         color: #142b45;
         line-height: 1.1;
@@ -115,7 +108,7 @@
       .vx-b-sub {
         margin-top: 4px;
         font-size: 10px;
-        font-weight: 600;
+        font-weight: 500;
         letter-spacing: 0.28em;
         color: #5b9b8c;
         text-transform: uppercase;
@@ -135,41 +128,96 @@
         background: linear-gradient(90deg, #142b45 0%, #0284c7 55%, #5b9b8c 100%);
         animation: vx-b-sweep 1.5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
       }
-      @keyframes vx-b-spin { to { transform: rotate(360deg); } }
+      @keyframes vx-b-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
       @keyframes vx-b-halo {
-        0%, 100% { opacity: 0.65; transform: scale(0.94); }
-        50% { opacity: 1; transform: scale(1.06); }
+        0%, 100% {
+          opacity: 0.65;
+          transform: scale(0.94);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.06);
+        }
       }
       @keyframes vx-b-breathe {
-        0%, 100% { transform: scale(1); }
-        50% { transform: scale(1.04); }
+        0%, 100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.04);
+        }
       }
       @keyframes vx-b-navy {
-        0% { opacity: 0.2; transform: translate3d(-2px, -3px, 0) scale(0.95); }
-        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+        0% {
+          opacity: 0.2;
+          transform: translate3d(-2px, -3px, 0) scale(0.95);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
       }
       @keyframes vx-b-teal {
-        0%, 20% { opacity: 0.15; transform: translate3d(3px, 3px, 0) scale(0.94); }
-        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+        0%, 20% {
+          opacity: 0.15;
+          transform: translate3d(3px, 3px, 0) scale(0.94);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(0, 0, 0) scale(1);
+        }
       }
       @keyframes vx-b-up {
-        from { opacity: 0; transform: translate3d(0, 8px, 0); }
-        to { opacity: 1; transform: translate3d(0, 0, 0); }
+        from {
+          opacity: 0;
+          transform: translate3d(0, 8px, 0);
+        }
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
       }
       @keyframes vx-b-sweep {
-        0% { transform: translate3d(-110%, 0, 0); }
-        100% { transform: translate3d(220%, 0, 0); }
+        0% {
+          transform: translate3d(-110%, 0, 0);
+        }
+        100% {
+          transform: translate3d(220%, 0, 0);
+        }
       }
       @media (prefers-reduced-motion: reduce) {
-        #vx-boot-loader { transition: opacity 200ms ease; }
-        #vx-boot-loader.vx-boot-done { transform: none; }
-        .vx-b-orbit, .vx-b-navy, .vx-b-teal, .vx-b-word, .vx-b-bar { animation: none; }
-        .vx-b-bar { transform: translate3d(50%, 0, 0); }
-        .vx-b-halo, .vx-b-mark { animation: vx-b-fade 2.2s ease-in-out infinite; }
+        #vx-boot-loader {
+          transition: opacity 200ms ease;
+        }
+        #vx-boot-loader.vx-boot-done {
+          transform: none;
+        }
+        .vx-b-orbit,
+        .vx-b-navy,
+        .vx-b-teal,
+        .vx-b-word,
+        .vx-b-bar {
+          animation: none;
+        }
+        .vx-b-bar {
+          transform: translate3d(50%, 0, 0);
+        }
+        .vx-b-halo,
+        .vx-b-mark {
+          animation: vx-b-fade 2.2s ease-in-out infinite;
+        }
       }
       @keyframes vx-b-fade {
-        0%, 100% { opacity: 0.6; }
-        50% { opacity: 1; }
+        0%, 100% {
+          opacity: 0.6;
+        }
+        50% {
+          opacity: 1;
+        }
       }
     </style>
     <title>VITANEX Healthcare | Cotton Roller Bandage &amp; Medical Supplies Distribution</title>

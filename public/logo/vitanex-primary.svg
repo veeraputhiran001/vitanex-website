@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none" role="img" aria-label="VITANEX Healthcare primary logo">
+  <!-- Temporary replaceable placeholder primary stacked lockup -->
+  <g transform="translate(58, 8)">
+    <path d="M10 14C16 14 21 19 25 27L32 41L43 18C45.5 14 49 12 54 12C50 20 42 36 35.5 48.5C33.8 51.8 30.2 51.8 28.5 48.5L17 26.5C14.5 21.8 12.2 17.5 10 14Z" fill="#142B45" />
+    <path d="M21 44L30.5 55.5C31.3 56.5 32.7 56.5 33.5 55.5L54 25C49 28 45.2 32.2 41.5 38.5L32 53L25.5 45.5C24 43.8 22.4 43.6 21 44Z" fill="#5B9B8C" />
+  </g>
+  <text x="90" y="90" text-anchor="middle" fill="#142B45" font-family="Inter, Manrope, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="0.06em">VITANEX</text>
+  <text x="90" y="108" text-anchor="middle" fill="#5B9B8C" font-family="Inter, Manrope, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="0.16em">HEALTHCARE</text>
+</svg>

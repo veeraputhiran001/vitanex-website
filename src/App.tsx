@@ -1,8 +1,9 @@
 import { Suspense, lazy } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { MainLayout } from '@/layouts/MainLayout';
+import { BrandLoader } from '@/components/BrandLoader';
+import Home from '@/pages/Home';
 
-const Home = lazy(() => import('@/pages/Home'));
 const About = lazy(() => import('@/pages/About'));
 const Products = lazy(() => import('@/pages/Products'));
 const ProductDetails = lazy(() => import('@/pages/ProductDetails'));
@@ -15,25 +16,10 @@ const Terms = lazy(() => import('@/pages/Terms'));
 const ThankYou = lazy(() => import('@/pages/ThankYou'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 
-function RouteLoader() {
-  return (
-    <div
-      className="flex min-h-[45vh] items-center justify-center px-4"
-      role="status"
-      aria-live="polite"
-    >
-      <div className="flex items-center gap-3 text-sm font-medium text-cool-grey">
-        <span className="h-5 w-5 animate-spin rounded-full border-2 border-sky border-t-teal" />
-        <span>Loading page…</span>
-      </div>
-    </div>
-  );
-}
-
 export function App() {
   return (
     <BrowserRouter>
-      <Suspense fallback={<RouteLoader />}>
+      <Suspense fallback={<BrandLoader variant="page" />}>
         <Routes>
           <Route element={<MainLayout />}>
             <Route path="/" element={<Home />} />

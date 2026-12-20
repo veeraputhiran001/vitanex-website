@@ -42,11 +42,11 @@ export function Hero() {
       />
       <div
         aria-hidden="true"
-        className="vx-orb-a pointer-events-none absolute -top-28 -right-24 h-[30rem] w-[30rem] rounded-full bg-[#38BDF8]/24 blur-[95px]"
+        className="vx-orb-a pointer-events-none absolute -top-28 -right-24 hidden h-[30rem] w-[30rem] rounded-full bg-[#38BDF8]/24 blur-[95px] sm:block"
       />
       <div
         aria-hidden="true"
-        className="vx-orb-b pointer-events-none absolute -bottom-28 -left-20 h-[26rem] w-[26rem] rounded-full bg-[#06B6D4]/15 blur-[95px]"
+        className="vx-orb-b pointer-events-none absolute -bottom-28 -left-20 hidden h-[26rem] w-[26rem] rounded-full bg-[#06B6D4]/15 blur-[95px] sm:block"
       />
 
       <Container className="relative">
@@ -139,6 +139,8 @@ export function Hero() {
                   alt="Neatly arranged white cotton roller bandages in multiple clinical widths"
                   width={900}
                   height={675}
+                  fetchPriority="high"
+                  decoding="async"
                   className="aspect-[16/11] w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.035]"
                 />
                 <div

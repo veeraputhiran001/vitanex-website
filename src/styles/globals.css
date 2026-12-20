@@ -379,6 +379,106 @@ textarea {
   transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
 }
 
+/* Custom VITANEX logo-based loader animations (compositor-only where possible) */
+@keyframes vx-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes vx-loader-halo {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes vx-loader-mark-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+@keyframes vx-loader-navy-reveal {
+  0% {
+    opacity: 0.25;
+    transform: translate3d(-2px, -3px, 0) scale(0.96);
+  }
+  35%, 100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes vx-loader-teal-reveal {
+  0%, 18% {
+    opacity: 0.18;
+    transform: translate3d(3px, 3px, 0) scale(0.95);
+  }
+  55%, 100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes vx-loader-bar-sweep {
+  0% {
+    transform: translate3d(-110%, 0, 0);
+  }
+  100% {
+    transform: translate3d(220%, 0, 0);
+  }
+}
+
+@keyframes vx-loader-fade {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.vx-loader-orbit {
+  animation: vx-loader-spin 1.9s linear infinite;
+  will-change: transform;
+}
+
+.vx-loader-halo {
+  animation: vx-loader-halo 2.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.vx-loader-mark {
+  animation: vx-loader-mark-breathe 2.6s var(--ease-out) infinite;
+}
+
+.vx-loader-stroke-navy {
+  transform-origin: 50% 50%;
+  animation: vx-loader-navy-reveal 1.4s var(--ease-out) both;
+}
+
+.vx-loader-stroke-teal {
+  transform-origin: 50% 50%;
+  animation: vx-loader-teal-reveal 1.4s var(--ease-out) both;
+}
+
+.vx-loader-bar {
+  animation: vx-loader-bar-sweep 1.5s var(--ease-in-out) infinite;
+  will-change: transform;
+}
+
+.vx-loader-wordmark {
+  animation: vx-enter-up 420ms var(--ease-out) both;
+}
+
 /* Respect reduced motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -390,8 +490,22 @@ textarea {
   .vx-float,
   .vx-float-delayed,
   .vx-enter,
-  .vx-pulse-dot {
+  .vx-pulse-dot,
+  .vx-loader-orbit,
+  .vx-loader-stroke-navy,
+  .vx-loader-stroke-teal,
+  .vx-loader-bar,
+  .vx-loader-wordmark {
     animation: none !important;
+  }
+
+  .vx-loader-halo,
+  .vx-loader-mark {
+    animation: vx-loader-fade 2.4s ease-in-out infinite !important;
+  }
+
+  .vx-loader-bar {
+    transform: translate3d(50%, 0, 0);
   }
 
   .vx-pressable,

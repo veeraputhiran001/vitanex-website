@@ -1,4 +1,4 @@
-import { isSupabaseConfigured, supabase } from '@/lib/supabase';
+import { loadSupabaseClient } from '@/lib/supabaseEnv';
 import type {
   EnquirySubmissionPayload,
   EnquirySubmissionResult,
@@ -60,7 +60,8 @@ export async function submitEnquiry(
     website: payload.website ?? '',
   };
 
-  if (!isSupabaseConfigured || !supabase) {
+  const supabase = await loadSupabaseClient();
+  if (!supabase) {
     await new Promise((resolve) => setTimeout(resolve, 250));
     return {
       success: true,

@@ -1,5 +1,5 @@
 import { INITIAL_PRODUCTS } from '@/data/products';
-import { isSupabaseConfigured, supabase } from '@/lib/supabase';
+import { loadSupabaseClient } from '@/lib/supabaseEnv';
 import type { Database } from '@/types/database';
 import type { Product } from '@/types/product';
 
@@ -25,7 +25,8 @@ function mapProductRow(row: ProductRow): Product {
  * falls back to the local schema-aligned dataset.
  */
 export async function getActiveProducts(): Promise<Product[]> {
-  if (!isSupabaseConfigured || !supabase) {
+  const supabase = await loadSupabaseClient();
+  if (!supabase) {
     return INITIAL_PRODUCTS.filter((item) => item.is_active).map((item) => ({
       ...item,
     }));
@@ -45,7 +46,8 @@ export async function getActiveProducts(): Promise<Product[]> {
 }
 
 export async function getProductBySlug(slug: string): Promise<Product | null> {
-  if (!isSupabaseConfigured || !supabase) {
+  const supabase = await loadSupabaseClient();
+  if (!supabase) {
     const match = INITIAL_PRODUCTS.find((item) => item.is_active && item.slug === slug);
     return match ? { ...match } : null;
   }

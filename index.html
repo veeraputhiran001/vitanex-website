@@ -19,6 +19,159 @@
       type="font/woff2"
       crossorigin
     />
+    <link
+      rel="preload"
+      href="/products/cotton-roller-bandage.jpg"
+      as="image"
+      fetchpriority="high"
+    />
+    <style>
+      #vx-boot-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 50%, #e0f2fe 100%);
+        transition: opacity 360ms cubic-bezier(0.23, 1, 0.32, 1),
+          transform 360ms cubic-bezier(0.23, 1, 0.32, 1);
+        pointer-events: none;
+        user-select: none;
+      }
+      #vx-boot-loader.vx-boot-done {
+        opacity: 0;
+        transform: scale(1.02);
+      }
+      .vx-b-stage {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 116px;
+        height: 116px;
+      }
+      .vx-b-halo {
+        position: absolute;
+        inset: 4px;
+        border-radius: 9999px;
+        background: radial-gradient(circle, rgba(56, 189, 248, 0.24) 0%, rgba(91, 155, 140, 0.12) 48%, transparent 72%);
+        animation: vx-b-halo 2.4s ease-in-out infinite;
+      }
+      .vx-b-track {
+        position: absolute;
+        inset: 0;
+        border-radius: 9999px;
+        border: 1px solid rgba(203, 229, 246, 0.9);
+      }
+      .vx-b-orbit {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        animation: vx-b-spin 1.9s linear infinite;
+      }
+      .vx-b-disc {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 82px;
+        height: 82px;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 0 14px 34px -14px rgba(15, 39, 71, 0.22);
+      }
+      .vx-b-mark {
+        width: 48px;
+        height: 48px;
+        animation: vx-b-breathe 2.4s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+      .vx-b-navy {
+        transform-origin: 50% 50%;
+        animation: vx-b-navy 900ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      }
+      .vx-b-teal {
+        transform-origin: 50% 50%;
+        animation: vx-b-teal 950ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      }
+      .vx-b-word {
+        margin-top: 22px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-family: "Clash Grotesk", "Satoshi", "Inter", system-ui, -apple-system, sans-serif;
+        animation: vx-b-up 380ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      }
+      .vx-b-title {
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        color: #142b45;
+        line-height: 1.1;
+      }
+      .vx-b-sub {
+        margin-top: 4px;
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.28em;
+        color: #5b9b8c;
+        text-transform: uppercase;
+      }
+      .vx-b-progress {
+        margin-top: 18px;
+        width: 112px;
+        height: 2px;
+        border-radius: 9999px;
+        background: rgba(203, 229, 246, 0.85);
+        overflow: hidden;
+      }
+      .vx-b-bar {
+        width: 50%;
+        height: 100%;
+        border-radius: 9999px;
+        background: linear-gradient(90deg, #142b45 0%, #0284c7 55%, #5b9b8c 100%);
+        animation: vx-b-sweep 1.5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+      }
+      @keyframes vx-b-spin { to { transform: rotate(360deg); } }
+      @keyframes vx-b-halo {
+        0%, 100% { opacity: 0.65; transform: scale(0.94); }
+        50% { opacity: 1; transform: scale(1.06); }
+      }
+      @keyframes vx-b-breathe {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.04); }
+      }
+      @keyframes vx-b-navy {
+        0% { opacity: 0.2; transform: translate3d(-2px, -3px, 0) scale(0.95); }
+        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+      }
+      @keyframes vx-b-teal {
+        0%, 20% { opacity: 0.15; transform: translate3d(3px, 3px, 0) scale(0.94); }
+        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+      }
+      @keyframes vx-b-up {
+        from { opacity: 0; transform: translate3d(0, 8px, 0); }
+        to { opacity: 1; transform: translate3d(0, 0, 0); }
+      }
+      @keyframes vx-b-sweep {
+        0% { transform: translate3d(-110%, 0, 0); }
+        100% { transform: translate3d(220%, 0, 0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #vx-boot-loader { transition: opacity 200ms ease; }
+        #vx-boot-loader.vx-boot-done { transform: none; }
+        .vx-b-orbit, .vx-b-navy, .vx-b-teal, .vx-b-word, .vx-b-bar { animation: none; }
+        .vx-b-bar { transform: translate3d(50%, 0, 0); }
+        .vx-b-halo, .vx-b-mark { animation: vx-b-fade 2.2s ease-in-out infinite; }
+      }
+      @keyframes vx-b-fade {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+    </style>
     <title>VITANEX Healthcare | Cotton Roller Bandage &amp; Medical Supplies Distribution</title>
     <meta
       name="description"
@@ -36,6 +189,35 @@
     />
   </head>
   <body class="bg-white text-[#0F172A] antialiased selection:bg-[#BAE6FD] selection:text-[#0F2747]">
+    <div id="vx-boot-loader" role="status" aria-live="polite" aria-label="Loading VITANEX Healthcare">
+      <div class="vx-b-stage">
+        <span class="vx-b-halo" aria-hidden="true"></span>
+        <span class="vx-b-track" aria-hidden="true"></span>
+        <svg class="vx-b-orbit" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="vx-b-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0284C7" stop-opacity="1" />
+              <stop offset="55%" stop-color="#5B9B8C" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="58" fill="none" stroke="url(#vx-b-grad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="118 250" />
+        </svg>
+        <div class="vx-b-disc">
+          <svg class="vx-b-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path class="vx-b-navy" d="M10 14C16 14 21 19 25 27L32 41L43 18C45.5 14 49 12 54 12C50 20 42 36 35.5 48.5C33.8 51.8 30.2 51.8 28.5 48.5L17 26.5C14.5 21.8 12.2 17.5 10 14Z" fill="#142B45" />
+            <path class="vx-b-teal" d="M21 44L30.5 55.5C31.3 56.5 32.7 56.5 33.5 55.5L54 25C49 28 45.2 32.2 41.5 38.5L32 53L25.5 45.5C24 43.8 22.4 43.6 21 44Z" fill="#5B9B8C" />
+          </svg>
+        </div>
+      </div>
+      <div class="vx-b-word">
+        <span class="vx-b-title">VITANEX</span>
+        <span class="vx-b-sub">Healthcare</span>
+        <div class="vx-b-progress" aria-hidden="true">
+          <div class="vx-b-bar"></div>
+        </div>
+      </div>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

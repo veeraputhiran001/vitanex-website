@@ -1,26 +1,17 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { getSupabaseEnv, isSupabaseConfigured } from '@/lib/supabaseEnv';
 import type { Database } from '@/types/database';
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL?.trim();
-const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+export { isSupabaseConfigured };
 
-/**
- * True only when both public Supabase environment variables are configured
- * (and not left as the placeholder values from `.env.example`).
- */
-export const isSupabaseConfigured: boolean = Boolean(
-  supabaseUrl &&
-    supabaseAnonKey &&
-    !supabaseUrl.includes('your-project-ref.supabase.co') &&
-    !supabaseAnonKey.includes('your-supabase-anon-key'),
-);
+const env = getSupabaseEnv();
 
 /**
  * Public browser Supabase client.
  * Uses ONLY the publishable/anon key — never the service-role key.
  */
-export const supabase: SupabaseClient<Database> | null = isSupabaseConfigured
-  ? createClient<Database>(supabaseUrl!, supabaseAnonKey!, {
+export const supabase: SupabaseClient<Database> | null = env
+  ? createClient<Database>(env.url, env.anonKey, {
       auth: {
         persistSession: false,
         autoRefreshToken: false,

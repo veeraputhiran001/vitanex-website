@@ -65,7 +65,10 @@ export function PrecisionField() {
     let particles: Particle[] = [];
 
     const seedParticles = () => {
-      const count = Math.min(58, Math.max(26, Math.round((width * height) / 24000)));
+      const isCompact = width < 640;
+      const count = isCompact
+        ? 18
+        : Math.min(58, Math.max(26, Math.round((width * height) / 24000)));
       const hues: Particle['hue'][] = ['sky', 'cyan', 'sky', 'navy', 'cyan'];
       particles = Array.from({ length: count }, (_, i) => {
         const depth = 0.45 + Math.random() * 0.95;

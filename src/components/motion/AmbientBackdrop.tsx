@@ -65,10 +65,11 @@ export function AmbientBackdrop() {
       aria-hidden="true"
       className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
     >
-      {/* Subtle drifting sky-blue atmospheric orbs */}
-      <div className="vx-orb-a absolute -top-40 -right-32 h-[34rem] w-[34rem] rounded-full bg-[#38BDF8]/10 blur-[110px]" />
-      <div className="vx-orb-b absolute top-[40%] -left-44 h-[32rem] w-[32rem] rounded-full bg-[#06B6D4]/8 blur-[120px]" />
-      <div className="vx-orb-a absolute -bottom-48 right-[15%] h-[28rem] w-[28rem] rounded-full bg-[#BAE6FD]/22 blur-[100px]" />
+      {/* Subtle drifting sky-blue atmospheric orbs (desktop/tablet; lightweight static gradient on mobile) */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_85%_8%,rgba(56,189,248,0.12)_0%,transparent_55%),radial-gradient(ellipse_at_12%_45%,rgba(6,182,212,0.08)_0%,transparent_50%)] sm:hidden" />
+      <div className="vx-orb-a absolute -top-40 -right-32 hidden h-[34rem] w-[34rem] rounded-full bg-[#38BDF8]/10 blur-[110px] sm:block" />
+      <div className="vx-orb-b absolute top-[40%] -left-44 hidden h-[32rem] w-[32rem] rounded-full bg-[#06B6D4]/8 blur-[120px] sm:block" />
+      <div className="vx-orb-a absolute -bottom-48 right-[15%] hidden h-[28rem] w-[28rem] rounded-full bg-[#BAE6FD]/22 blur-[100px] sm:block" />
 
       {/* Smooth cursor-following light aura */}
       <div
